@@ -75,12 +75,26 @@ h2 {
 
 .sample-label {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 4px;
   min-height: 52px;
   color: #303846;
+  text-align: center;
+}
+
+.sample-label span {
   font-size: 17px;
   font-weight: 650;
+}
+
+.sample-label small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 560;
+  line-height: 1.25;
 }
 
 .sample-body {
@@ -126,7 +140,15 @@ p {
   }
 
   .sample-label {
+    padding: 0 2px;
+  }
+
+  .sample-label span {
     font-size: 15px;
+  }
+
+  .sample-label small {
+    font-size: 11px;
   }
 
   audio {
